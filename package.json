@@ -9,7 +9,8 @@
   "type": "module",
   "scripts": {
     "start": "node src/index.js",
-    "test": "node --test src/**/*.test.js"
+    "test": "node --test src/**/*.test.js",
+    "bundle:prod": "npx ncc build src/index.js -o dist/ncc"
   },
   "engines": {
     "node": ">=18.0.0"
@@ -31,7 +32,9 @@
   },
   "devDependencies": {
     "@types/react": "^18.3.0",
+    "@vercel/ncc": "^0.38.4",
     "ink-testing-library": "^3.0.0",
+    "pkg": "^5.8.1",
     "tsx": "^4.19.0"
   }
 }
